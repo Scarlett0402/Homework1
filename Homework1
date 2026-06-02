@@ -1,0 +1,10 @@
+#Apa yang dilakukan proyek secara umum?
+Menguji kemampuan bahasa Indonesia dan Inggris pengguna dengan menyajikan beberapa kata dalam satu bahasa dan meminta pengguna untuk menerjemahkannya ke bahasa lain.
+
+#Variabel apa yang digunakan dalam proyek ini, dan mengapa?
+- in_words --> kata dalam bahasa Indonesia
+- eng_words --> kata dalam bahasa Inggris
+
+#Jenis loop apa yang digunakan dalam program ini, dan mengapa?
+- while loop --> terus berjalan hingga program dihentikan
+- for --> berjalan dalam jumlah pengulangan tertentu
